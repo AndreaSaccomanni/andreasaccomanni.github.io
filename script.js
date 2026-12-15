@@ -76,6 +76,22 @@
     }, { passive: true });
   }
 
+  // Certifications: show all / show only the latest three
+  const certsToggle = document.getElementById('certs-toggle');
+  const extraCerts = document.getElementById('more-certs');
+  if (certsToggle && extraCerts) {
+    const label = certsToggle.querySelector('.certs-toggle__label');
+    const setExpanded = (open) => {
+      certsToggle.setAttribute('aria-expanded', String(open));
+      extraCerts.hidden = !open;
+      if (label) label.textContent = open ? 'Mostra solo le ultime tre' : 'Visualizza tutte le certificazioni';
+    };
+    certsToggle.addEventListener('click', () => {
+      setExpanded(certsToggle.getAttribute('aria-expanded') !== 'true');
+    });
+    setExpanded(false);
+  }
+
   // Copy email
   const copyStatus = document.getElementById('copy-status');
   document.querySelectorAll('[data-copy]').forEach((button) => {

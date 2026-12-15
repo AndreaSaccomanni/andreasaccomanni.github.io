@@ -19,7 +19,7 @@ Sito statico (HTML, CSS, JavaScript) pubblicato con **GitHub Pages** all'indiriz
 ```
 index.html                  Pagina unica
 styles.css                  Design system e stili (responsive + print)
-script.js                   Reveal on scroll, navigazione attiva, menu mobile, copia email
+script.js                   Reveal on scroll, navigazione attiva, menu mobile, copia email, toggle certificazioni
 assets/
   ritratto.jpg              Ritratto
   Andrea-Saccomanni-CV.pdf  Curriculum in PDF
