@@ -11,7 +11,7 @@ Sito statico (HTML, CSS, JavaScript) pubblicato con **GitHub Pages** all'indiriz
 - Profilo e riepilogo professionale
 - Esperienze lavorative (Kostelia S.R.L., ClimaWatt, Vetrya)
 - Competenze tecniche e linguistiche
-- Istruzione e certificazioni (ProfessionAI, Udemy, EPICODE in raccolta, Kostelia S.R.L.)
+- Istruzione e certificazioni (ProfessionAI, Udemy, Kostelia S.R.L.)
 - Contatti, profili LinkedIn/GitHub e CV scaricabile in PDF
 
 ## Struttura
@@ -26,7 +26,7 @@ assets/
   favicon.svg               Icona
   og-image.png              Immagine di anteprima social
   fonts/                    Font self-hosted (Bricolage Grotesque, Geist, Geist Mono)
-  certificazioni/           Certificato EPICODE e attestato privacy
+  certificazioni/           Attestato privacy Kostelia
 ```
 
 ## Sviluppo locale
