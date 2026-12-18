@@ -60,7 +60,24 @@
   <header class="site-header" id="site-header">
     <div class="site-header__inner">
       <a class="brand" href="#top" aria-label="Andrea Saccomanni — torna all'inizio">
-        <span class="brand__mark" aria-hidden="true">AS</span>
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="brand-tile" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#212920"/>
+              <stop offset="1" stop-color="#090C09"/>
+            </linearGradient>
+            <linearGradient id="brand-ring" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F39A72" stop-opacity=".9"/>
+              <stop offset=".55" stop-color="#E2683C" stop-opacity=".45"/>
+              <stop offset="1" stop-color="#F1EDE1" stop-opacity=".2"/>
+            </linearGradient>
+          </defs>
+          <rect x=".75" y=".75" width="38.5" height="38.5" rx="8.5" fill="url(#brand-tile)"/>
+          <rect x=".75" y=".75" width="38.5" height="38.5" rx="8.5" fill="none" stroke="url(#brand-ring)" stroke-width="1.5"/>
+          <path d="M9.8 29.6 19 9.6l9.2 20" fill="none" stroke="#F1EDE1" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M14.6 22.9h9.2" fill="none" stroke="#E2683C" stroke-width="3" stroke-linecap="square"/>
+          <rect x="30.2" y="28.4" width="3.7" height="3.7" fill="#E2683C"/>
+        </svg>
         <span class="brand__name">Andrea Saccomanni</span>
       </a>
 
